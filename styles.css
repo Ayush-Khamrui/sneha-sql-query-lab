@@ -1,0 +1,123 @@
+:root {
+  --paper:#f5f4ef; --white:#fff; --ink:#181a2d; --muted:#505466; --edge:#deded7;
+  --navy:#14162b; --violet:#5331b8; --soft:#eee8ff; --lime:#e5f598; --green:#255938;
+  --heading:Georgia,"Times New Roman",serif; --sans:system-ui,-apple-system,BlinkMacSystemFont,"Segoe UI",sans-serif;
+  font-family:var(--sans); color:var(--ink); background:var(--paper); font-synthesis:none;
+}
+* {box-sizing:border-box}
+[hidden] {display:none!important}
+body {margin:0; min-height:100vh}
+a {color:inherit}
+button,input,textarea {font:inherit}
+button {cursor:pointer}
+button:disabled {cursor:wait;opacity:.65}
+:focus-visible {outline:3px solid #7954e6;outline-offset:3px}
+.skip {position:absolute;top:-8rem;left:1rem;background:white;padding:.8rem;z-index:3}
+.skip:focus {top:1rem}
+.topbar {background:var(--navy);color:#fff;display:flex;align-items:center;justify-content:space-between;padding:14px max(24px,calc((100vw - 1420px)/2));gap:15px}
+.brand {display:inline-flex;align-items:center;gap:11px;text-decoration:none;font-size:19px;font-weight:740}
+.brand-mark {background:var(--lime);color:var(--navy);border-radius:9px;display:grid;place-items:center;width:33px;height:33px;font-size:22px}
+#account {display:flex;align-items:center;gap:12px;font-size:14px}
+#account .quiet {color:#eee;border-color:#56596d}
+main {min-height:calc(100vh - 125px)}
+.login-shell {width:min(1160px,calc(100% - 48px));margin:0 auto;padding:clamp(58px,10vh,135px) 0;display:grid;grid-template-columns:1.2fr .8fr;gap:clamp(35px,7vw,115px);align-items:center}
+.eyebrow {font-family:ui-monospace,monospace;color:var(--violet);letter-spacing:.105em;font-size:.78rem;font-weight:750;margin:0 0 12px;text-transform:uppercase}
+h1,h2,h3,p {margin-top:0}
+h1,.login-card h2 {font-family:var(--heading);font-weight:500;letter-spacing:-.045em}
+.login-intro h1 {font-size:clamp(54px,7vw,104px);line-height:.94;margin:0 0 27px}
+h1 em {color:var(--violet);font-weight:500}
+.login-intro>p:not(.eyebrow) {font-size:1.14rem;color:var(--muted);line-height:1.65;max-width:450px}
+.login-meta {display:flex;gap:24px;flex-wrap:wrap;padding-top:16px;color:var(--muted);font-size:.9rem}
+.login-meta span {border-top:1px solid #bbb9b2;padding-top:10px;min-width:86px}
+.login-meta b {color:var(--ink);font-size:1.25rem}
+.card {background:var(--white);border:1px solid var(--edge);border-radius:16px;padding:22px}
+.login-card {padding:clamp(25px,4vw,44px);box-shadow:0 18px 50px #21153b0b}
+.login-card h2 {font-size:clamp(32px,4vw,47px);margin-bottom:9px}
+.login-card p {color:var(--muted);line-height:1.5}
+.login-card .eyebrow {color:var(--violet)}
+.login-card label,.editor-label {display:block;font-weight:720;font-size:.88rem;margin:16px 0 7px}
+.login-card input {display:block;width:100%;padding:11px 13px;background:#fbfaf8;border:1px solid #c7c7d0;border-radius:8px;color:var(--ink)}
+.primary,.quiet,.button-link {display:inline-flex;align-items:center;justify-content:center;gap:8px;border-radius:8px;font-weight:730;padding:9px 13px;font-size:.88rem;line-height:1.35;text-decoration:none}
+.primary {color:#fff;background:var(--violet);border:1px solid var(--violet)}
+.primary:hover {background:#402196}
+.quiet,.button-link {background:transparent;border:1px solid #c8c7d0;color:var(--ink)}
+.quiet:hover,.button-link:hover {background:#5331b815}
+.login-card .primary {width:100%;justify-content:space-between;margin-top:20px;padding:12px}
+.small {font-size:.82rem;color:var(--muted)}
+.login-card .small {margin:15px 0 0}
+.error,.login-card .error {color:#a12136}
+footer {text-align:center;color:var(--muted);font-size:.83rem;padding:22px}
+footer span {color:var(--violet);margin:0 5px}
+.workspace {max-width:1470px;margin:auto;padding:22px 25px 35px;display:grid;grid-template-columns:228px minmax(0,1fr);gap:24px}
+.sidebar {align-self:start;position:sticky;top:14px;background:#ebeae3;border:1px solid var(--edge);border-radius:14px;padding:12px;max-height:calc(100vh - 28px);overflow:auto}
+#navigation {display:grid;gap:3px}
+#navigation a {display:flex;align-items:baseline;gap:7px;text-decoration:none;padding:7px 8px;border-radius:6px;font-size:.81rem;line-height:1.28}
+#navigation a:hover {background:#ddd9e9}
+#navigation a[aria-current="page"] {background:var(--violet);color:#fff}
+#navigation details {margin:4px 0}
+#navigation details summary {padding:8px 4px;font-size:.83rem;font-weight:720;cursor:pointer}
+.day-no {font-family:ui-monospace,monospace;flex:0 0 2ch}
+.nav-done {margin-left:auto}
+.sidebar-progress {margin-top:12px;border-top:1px solid #cdcdc2;padding:10px 3px 0;font-size:.8rem}
+progress {accent-color:var(--violet);width:100%;height:8px}
+#content {min-width:0}
+.hero {background:var(--navy);color:white;border-radius:16px;padding:clamp(24px,4vw,48px);margin-bottom:20px}
+.hero .eyebrow {color:var(--lime)}
+.hero h1 {font-size:clamp(38px,5vw,65px);line-height:1.02;margin-bottom:14px}
+.hero p:not(.eyebrow) {color:#d7d7e7;line-height:1.6;max-width:66ch}
+.hero .primary {background:var(--lime);color:var(--navy);border-color:var(--lime)}
+.hero .primary:hover {background:#eefcb7}
+.hero .focus {margin:0}
+.row {display:flex;gap:9px;align-items:center;flex-wrap:wrap}
+.between {justify-content:space-between}
+.overview-grid {display:grid;gap:14px;grid-template-columns:repeat(2,minmax(0,1fr))}
+.overview-grid .card h3 {margin-bottom:9px}
+.overview-grid a:not(.button-link), .patterns td a {color:var(--violet);font-weight:650}
+.overview-grid ol {margin:0;padding-left:22px;line-height:1.75}
+.schedule {margin-top:15px}
+.schedule ul {display:grid;gap:8px;list-style:none;padding:0;margin-bottom:0}
+.schedule li {display:grid;grid-template-columns:115px 63px 1fr;gap:8px;align-items:baseline;font-size:.9rem}
+.schedule li span {color:var(--muted)}
+.lesson-layout {display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.1fr);gap:15px;align-items:start}
+.lesson-copy h2,.lab h2 {font-size:1.15rem;margin-bottom:9px}
+.lesson-copy p,.task-prompt {color:var(--muted);line-height:1.55;font-size:.93rem}
+.lesson-copy .card + .card {margin-top:14px}
+pre,textarea,.mono {font-family:ui-monospace,SFMono-Regular,monospace}
+pre {background:#f0edf8;color:#242039;padding:12px;border-radius:8px;white-space:pre-wrap;overflow-wrap:anywhere;font-size:.8rem;line-height:1.5}
+.tab-list {display:flex;gap:5px;flex-wrap:wrap;margin-bottom:15px}
+.tab-list button {padding:7px 9px}
+.tab-list [aria-pressed="true"] {background:var(--soft);color:var(--violet);border-color:#bda8f6}
+.lab {min-width:0}
+textarea {width:100%;min-height:164px;resize:vertical;border-radius:9px;padding:13px;background:#181b32;color:#f1eafa;border:1px solid #3e4262;font-size:.84rem;line-height:1.6;tab-size:2}
+.editor-actions {margin:10px 0}
+.lab details,.lesson-copy details {border-top:1px solid var(--edge);margin-top:12px;padding-top:10px}
+summary {cursor:pointer;font-weight:680}
+details p {margin:8px 0 0}
+.result {margin:13px 0;min-height:36px;border:1px solid var(--edge);padding:10px;border-radius:8px;background:#fafaf7;overflow-wrap:anywhere;font-size:.84rem}
+.result p {margin:0 0 7px}
+.result p:last-child {margin:0}
+.result .passed {color:var(--green);font-weight:750}
+.table-wrap {overflow:auto;max-width:100%}
+table {border-collapse:collapse;width:100%;text-align:left;font-size:.84rem}
+th,td {border-bottom:1px solid var(--edge);padding:7px 8px;vertical-align:top}
+th {background:#efede6}
+.null {color:var(--muted);font-style:italic}
+.lesson-controls {margin-top:16px}
+.schema code {overflow-wrap:anywhere;color:var(--violet);font-size:.78rem}
+.schema dt {font-weight:750;margin:10px 0 3px}
+.schema dd {margin:0}
+.patterns td {line-height:1.55}
+.mock {margin-top:17px}
+.mock li {margin-bottom:8px;line-height:1.4}
+@media(max-width:1050px) {
+  .workspace {grid-template-columns:190px minmax(0,1fr);gap:15px;padding-inline:15px}
+  .lesson-layout {grid-template-columns:1fr}
+}
+@media(max-width:700px) {
+  .login-shell {grid-template-columns:1fr;padding-block:42px;gap:32px}
+  .login-intro h1 br:nth-of-type(2) {display:none}
+  .workspace {display:block}
+  .sidebar {position:static;margin-bottom:15px;max-height:235px}
+  .overview-grid {grid-template-columns:1fr}
+  .schedule li {grid-template-columns:95px 58px 1fr}
+}

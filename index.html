@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#14162b">
+  <title>Query Lab · SQL for Sneha</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script src="./data.js" defer></script>
+  <script src="./course.js" defer></script>
+  <script src="./app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="#overview"><span class="brand-mark" aria-hidden="true">⌘</span> Query Lab</a>
+  <div id="account" hidden><span>Sneha</span> <button id="logout" class="quiet">Sign out</button></div>
+</header>
+<main id="main">
+  <section id="login" class="login-shell">
+    <div class="login-intro">
+      <p class="eyebrow">THE ANALYST COURSE</p>
+      <h1>Learn SQL by<br>asking better<br><em>questions.</em></h1>
+      <p>Go from your first SELECT to solving analyst interview cases with data you can query as you learn.</p>
+      <div class="login-meta"><span><b>20</b> days</span><span><b>100</b> hours</span><span><b>60</b> exercises</span></div>
+    </div>
+    <form id="login-form" class="card login-card">
+      <p class="eyebrow">YOUR WORKSPACE</p>
+      <h2>Welcome, Sneha.</h2>
+      <p>Sign in to start your course or pick up where you left off.</p>
+      <label for="username">Username</label>
+      <input id="username" name="username" autocomplete="username" required>
+      <label for="password">Password</label>
+      <input id="password" name="password" type="password" autocomplete="current-password" required>
+      <p id="login-error" class="error" role="alert" hidden></p>
+      <button class="primary" type="submit">Open workspace</button>
+      <p class="small">Practice account. Progress is saved in this browser.</p>
+    </form>
+  </section>
+  <div id="workspace" class="workspace" hidden>
+    <aside class="sidebar" aria-label="Course navigation">
+      <nav id="navigation"></nav>
+      <div class="sidebar-progress"><label for="progress" id="progress-text"></label><progress id="progress" max="20" value="0"></progress></div>
+    </aside>
+    <div id="content"></div>
+  </div>
+</main>
+<footer>Query Lab <span>·</span> SQL for data and business analysts</footer>
+<noscript>Enable JavaScript to use the SQL course.</noscript>
+</body>
+</html>
